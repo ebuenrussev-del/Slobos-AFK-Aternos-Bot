@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "guard",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "wwintervanilla.aternos.me",
+    "port": "46545",
     "version": "",
     "try-creative": false
   },
